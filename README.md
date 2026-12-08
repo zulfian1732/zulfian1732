@@ -1,6 +1,6 @@
 # Hi, I'm Zulfian 👋
 
-**Python GTK App Dev | Author of Jollpi Text Editor & Munquet Converter | Architect of MUN-AI | Linux Enthusiast | Full Stack Laravel**
+**Python GTK App Dev | Author of MUN-AI, Jollpi Text Editor & Munquet Converter | Linux Enthusiast | Full Stack Laravel**
 
 ---
 
